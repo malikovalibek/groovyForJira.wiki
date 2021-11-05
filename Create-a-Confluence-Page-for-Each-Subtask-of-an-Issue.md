@@ -1,4 +1,5 @@
 https://library.adaptavist.com/entity/create-a-confluence-page-for-each-subtask-of-an-issue
+
 Overview
 When working in Jira, often you want to continue a conversation about an issue in a corresponding Confluence page. Having all date on a confluence page can be useful when defining specifications for a task, swarming on an incident, and any other collaborative action in your workflow. Use this script to create a corresponding page, with hierarchy in place, for each sub-task of an issue in a Confluence space linked via application links.
 
